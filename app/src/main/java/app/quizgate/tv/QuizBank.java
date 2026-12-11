@@ -39,11 +39,18 @@ public final class QuizBank {
     private final Map<String, String> lastStem = new HashMap<>();
     /** 本轮（一次遮罩）已出过的题干，保证一轮内不重复。MaskView 创建时 reset。 */
     private final Set<String> usedThisRound = new HashSet<>();
+    /** 跨轮记忆：题干 -> 上次出现的轮次号。抽题优先挑最久没出过的，降低跨轮重复感。 */
+    private final Map<String, Integer> lastSeenRound = new HashMap<>();
+    /** 轮次计数，resetRound 时自增。 */
+    private int roundNo = 0;
 
     public QuizBank(Context ctx) { this.ctx = ctx.getApplicationContext(); }
 
-    /** 开始新一轮答题：清空去重记录。由 MaskView 构造时调用。 */
-    public void resetRound() { usedThisRound.clear(); }
+    /** 开始新一轮答题：清空本轮去重记录，跨轮记忆保留。由 MaskView 构造时调用。 */
+    public void resetRound() {
+        usedThisRound.clear();
+        roundNo++;
+    }
 
     /** 打乱选项，返回打乱后正确答案的下标。 */
     public static int shuffle(String[] opts, int answerIdx, Random r) {
@@ -102,8 +109,13 @@ public final class QuizBank {
         List<Q> fresh = new ArrayList<>();
         for (Q c : list) if (!usedThisRound.contains(c.stem)) fresh.add(c);
         if (fresh.isEmpty()) return null;
-        // 在新鲜题里优先避开上一道（体验更好）
-        Q src = fresh.get(r.nextInt(fresh.size()));
+        // 跨轮去重：优先从「最久没出过」的题里抽（没出过的排最前），
+        // 只在前 1/3（至少 1 道）候选里随机，既降低重复感又保留随机性。
+        fresh.sort((a, b) -> Integer.compare(
+                lastSeenRound.getOrDefault(a.stem, Integer.MIN_VALUE),
+                lastSeenRound.getOrDefault(b.stem, Integer.MIN_VALUE)));
+        int pool = Math.max(1, (fresh.size() + 2) / 3);
+        Q src = fresh.get(r.nextInt(pool));
         String last = lastStem.get(subjectKey + grade);
         if (fresh.size() > 1 && last != null && last.equals(src.stem)) {
             src = fresh.get(r.nextInt(fresh.size()));
@@ -121,9 +133,10 @@ public final class QuizBank {
         return out;
     }
 
-    /** 把抽出的题登记到本轮集合。 */
+    /** 把抽出的题登记到本轮集合，并记录它出现的轮次（跨轮去重用）。 */
     private Q mark(Q q) {
         usedThisRound.add(q.stem);
+        lastSeenRound.put(q.stem, roundNo);
         return q;
     }
 

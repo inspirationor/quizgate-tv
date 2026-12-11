@@ -27,9 +27,28 @@ public final class Core {
         // 最多试 40 次生成一道没出过的题；数字组合足够多，几乎第一次就命中。
         int attempt = 0;
         do {
-            if (g <= 2) {
-                // 1-2 年级：20 以内加减、连加、比大小、填空
-                int type = r.nextInt(4);
+            if (g == 1) {
+                // 一年级：50 以内加减（含进位/退位）、整十、连加连减、填空、比大小
+                int type = r.nextInt(5);
+                if (type == 0) {
+                    int a = 11 + r.nextInt(38), b = 1 + r.nextInt(50 - a);
+                    ans = a + b; stem = a + " + " + b + " = ?";
+                } else if (type == 1) {
+                    int a = 11 + r.nextInt(40), b = 1 + r.nextInt(a - 1);
+                    ans = a - b; stem = a + " - " + b + " = ?";
+                } else if (type == 2) {
+                    int a = 10 * (1 + r.nextInt(4)), b = 10 * (1 + r.nextInt(5 - a / 10));
+                    ans = a + b; stem = a + " + " + b + " = ?";
+                } else if (type == 3) {
+                    int a = 5 + r.nextInt(15), b = 1 + r.nextInt(10), c = 1 + r.nextInt(10);
+                    ans = a + b + c; stem = a + " + " + b + " + " + c + " = ?";
+                } else {
+                    int a = 1 + r.nextInt(40), b = 1 + r.nextInt(50 - a);
+                    ans = a + b; stem = "( ) + " + a + " = " + ans + "，括号里填几？";
+                }
+            } else if (g == 2) {
+                // 二年级：20 以内加减、连加、填空 + 表内乘法、表内除法
+                int type = r.nextInt(6);
                 if (type == 0) {
                     int a = 1 + r.nextInt(19), b = 1 + r.nextInt(20 - a);
                     ans = a + b; stem = a + " + " + b + " = ?";
@@ -39,9 +58,17 @@ public final class Core {
                 } else if (type == 2) {
                     int a = 1 + r.nextInt(6), b = 1 + r.nextInt(6), c = 1 + r.nextInt(6);
                     ans = a + b + c; stem = a + " + " + b + " + " + c + " = ?";
-                } else {
+                } else if (type == 3) {
                     int a = 1 + r.nextInt(9), b = 1 + r.nextInt(9);
                     ans = a + b; stem = "( ) + " + a + " = " + ans + "，括号里填几？";
+                } else if (type == 4) {
+                    // 表内乘法：2-9 的乘法口诀
+                    int a = 2 + r.nextInt(8), b = 2 + r.nextInt(8);
+                    ans = a * b; stem = a + " × " + b + " = ?";
+                } else {
+                    // 表内除法：先算被除数保证整除
+                    int b = 2 + r.nextInt(8), q = 2 + r.nextInt(8);
+                    ans = q; stem = (b * q) + " ÷ " + b + " = ?";
                 }
             } else if (g <= 4) {
                 // 3-4 年级：表内乘除、两三位数加减、混合

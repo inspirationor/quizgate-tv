@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "subject": "语文",
   "grade": 2,
   "items": [
@@ -8,12 +8,12 @@
       "subject": "语文",
       "stem": "“森”字由几个“木”组成？",
       "options": [
-        "2 个",
         "3 个",
         "4 个",
-        "5 个"
+        "5 个",
+        "2 个"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "三木为森"
     },
     {
@@ -21,12 +21,12 @@
       "subject": "语文",
       "stem": "“明”字由哪两个字组成？",
       "options": [
+        "口 + 月",
         "日 + 月",
         "日 + 目",
-        "月 + 目",
-        "口 + 月"
+        "月 + 目"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "日月同辉为明"
     },
     {
@@ -34,12 +34,12 @@
       "subject": "语文",
       "stem": "“春”的拼音是？",
       "options": [
-        "chūn",
-        "cūn",
         "chuēn",
-        "chōng"
+        "chōng",
+        "chūn",
+        "cūn"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "春读 chūn"
     },
     {
@@ -47,12 +47,12 @@
       "subject": "语文",
       "stem": "一（ ）马，括号里用什么量词？",
       "options": [
-        "条",
-        "匹",
         "只",
-        "头"
+        "头",
+        "条",
+        "匹"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "马用“匹”"
     },
     {
@@ -73,12 +73,12 @@
       "subject": "语文",
       "stem": "“黑”的反义词是？",
       "options": [
+        "灰",
         "白",
         "红",
-        "暗",
-        "灰"
+        "暗"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "黑与白相对"
     },
     {
@@ -86,12 +86,12 @@
       "subject": "语文",
       "stem": "“休”字表示什么意思？",
       "options": [
-        "人靠着树休息",
-        "水在流动",
         "火在燃烧",
-        "手在劳动"
+        "手在劳动",
+        "人靠着树休息",
+        "水在流动"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "左边是人，右边是木"
     },
     {
@@ -99,15 +99,17 @@
       "subject": "语文",
       "stem": "下面哪个词表示颜色？",
       "options": [
-        "跑步",
-        "红色",
         "桌子",
-        "唱歌"
+        "唱歌",
+        "跑步",
+        "红色"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "“红色”是颜色词"
     },
     {
+      "id": "c2-009",
+      "subject": "语文",
       "stem": "“林”字由几个“木”组成？",
       "options": [
         "2 个",
@@ -116,20 +118,24 @@
         "3 个"
       ],
       "answerIndex": 0,
-      "explanation": "正确答案是「2 个」"
+      "explanation": ""
     },
     {
+      "id": "c2-010",
+      "subject": "语文",
       "stem": "“从”字由哪两个字组成？",
       "options": [
+        "人 + 大",
         "人 + 人",
         "大 + 大",
-        "人 + 木",
-        "人 + 大"
+        "人 + 木"
       ],
-      "answerIndex": 0,
-      "explanation": "正确答案是「人 + 人」"
+      "answerIndex": 1,
+      "explanation": ""
     },
     {
+      "id": "c2-011",
+      "subject": "语文",
       "stem": "“秋”的拼音是？",
       "options": [
         "qīu",
@@ -138,20 +144,24 @@
         "quī"
       ],
       "answerIndex": 2,
-      "explanation": "正确答案是「qiū」"
+      "explanation": ""
     },
     {
+      "id": "c2-012",
+      "subject": "语文",
       "stem": "一（ ）鱼，括号里用什么量词？",
       "options": [
-        "条",
         "头",
         "只",
-        "个"
+        "个",
+        "条"
       ],
-      "answerIndex": 0,
-      "explanation": "正确答案是「条」"
+      "answerIndex": 3,
+      "explanation": ""
     },
     {
+      "id": "c2-013",
+      "subject": "语文",
       "stem": "一（ ）花，括号里用什么量词？",
       "options": [
         "朵",
@@ -160,9 +170,11 @@
         "个"
       ],
       "answerIndex": 0,
-      "explanation": "正确答案是「朵」"
+      "explanation": ""
     },
     {
+      "id": "c2-014",
+      "subject": "语文",
       "stem": "“寒冷”的近义词是？",
       "options": [
         "炎热",
@@ -171,64 +183,76 @@
         "温暖"
       ],
       "answerIndex": 1,
-      "explanation": "正确答案是「严寒」"
+      "explanation": ""
     },
     {
+      "id": "c2-015",
+      "subject": "语文",
       "stem": "“早”的反义词是？",
       "options": [
-        "晚",
-        "暗",
         "夜",
-        "迟"
-      ],
-      "answerIndex": 0,
-      "explanation": "正确答案是「晚」"
-    },
-    {
-      "stem": "“尖”字表示什么意思？",
-      "options": [
-        "左右一样",
-        "上小下大",
-        "上大下小",
-        "又圆又方"
-      ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「上小下大」"
-    },
-    {
-      "stem": "下面哪个词表示动作？",
-      "options": [
-        "红色",
-        "桌子",
-        "奔跑",
-        "美丽"
+        "迟",
+        "晚",
+        "暗"
       ],
       "answerIndex": 2,
-      "explanation": "正确答案是「奔跑」"
+      "explanation": ""
     },
     {
-      "stem": "“认真”的近义词是？",
+      "id": "c2-016",
+      "subject": "语文",
+      "stem": "“尖”字表示什么意思？",
       "options": [
-        "仔细",
-        "随便",
-        "马虎",
-        "粗心"
-      ],
-      "answerIndex": 0,
-      "explanation": "正确答案是「仔细」"
-    },
-    {
-      "stem": "“日”和“月”合起来是什么字？",
-      "options": [
-        "昌",
-        "阳",
-        "朋",
-        "明"
+        "上大下小",
+        "又圆又方",
+        "左右一样",
+        "上小下大"
       ],
       "answerIndex": 3,
-      "explanation": "正确答案是「明」"
+      "explanation": ""
     },
     {
+      "id": "c2-017",
+      "subject": "语文",
+      "stem": "下面哪个词表示动作？",
+      "options": [
+        "奔跑",
+        "美丽",
+        "红色",
+        "桌子"
+      ],
+      "answerIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": "c2-018",
+      "subject": "语文",
+      "stem": "“认真”的近义词是？",
+      "options": [
+        "粗心",
+        "仔细",
+        "随便",
+        "马虎"
+      ],
+      "answerIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "c2-019",
+      "subject": "语文",
+      "stem": "“日”和“月”合起来是什么字？",
+      "options": [
+        "阳",
+        "朋",
+        "明",
+        "昌"
+      ],
+      "answerIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "c2-020",
+      "subject": "语文",
       "stem": "“哭”的反义词是？",
       "options": [
         "闹",
@@ -237,7 +261,1047 @@
         "笑"
       ],
       "answerIndex": 3,
-      "explanation": "正确答案是「笑」"
+      "explanation": ""
+    },
+    {
+      "id": "c2-021",
+      "subject": "语文",
+      "stem": "成语「守株待（ ）」空缺的是？",
+      "options": [
+        "兔",
+        "羊",
+        "鼠",
+        "鸟"
+      ],
+      "answerIndex": 0,
+      "explanation": "守株待兔"
+    },
+    {
+      "id": "c2-022",
+      "subject": "语文",
+      "stem": "成语「画蛇添（ ）」空缺的是？",
+      "options": [
+        "尾",
+        "足",
+        "手",
+        "脚"
+      ],
+      "answerIndex": 1,
+      "explanation": "画蛇添足"
+    },
+    {
+      "id": "c2-023",
+      "subject": "语文",
+      "stem": "成语「亡羊补（ ）」空缺的是？",
+      "options": [
+        "圈",
+        "门",
+        "牢",
+        "墙"
+      ],
+      "answerIndex": 2,
+      "explanation": "亡羊补牢"
+    },
+    {
+      "id": "c2-024",
+      "subject": "语文",
+      "stem": "成语「井底之（ ）」空缺的是？",
+      "options": [
+        "鱼",
+        "鸟",
+        "虫",
+        "蛙"
+      ],
+      "answerIndex": 3,
+      "explanation": "井底之蛙"
+    },
+    {
+      "id": "c2-025",
+      "subject": "语文",
+      "stem": "成语「狐假虎（ ）」空缺的是？",
+      "options": [
+        "威",
+        "凶",
+        "猛",
+        "力"
+      ],
+      "answerIndex": 0,
+      "explanation": "狐假虎威"
+    },
+    {
+      "id": "c2-026",
+      "subject": "语文",
+      "stem": "成语「对牛弹（ ）」空缺的是？",
+      "options": [
+        "歌",
+        "琴",
+        "鼓",
+        "曲"
+      ],
+      "answerIndex": 1,
+      "explanation": "对牛弹琴"
+    },
+    {
+      "id": "c2-027",
+      "subject": "语文",
+      "stem": "《咏鹅》的作者是？",
+      "options": [
+        "杜甫",
+        "王之涣",
+        "骆宾王",
+        "李白"
+      ],
+      "answerIndex": 2,
+      "explanation": "《咏鹅》是骆宾王写的"
+    },
+    {
+      "id": "c2-028",
+      "subject": "语文",
+      "stem": "“白毛浮绿水”的下一句是？",
+      "options": [
+        "曲项向天歌",
+        "春江水暖鸭先知",
+        "鹅鹅鹅",
+        "红掌拨清波"
+      ],
+      "answerIndex": 3,
+      "explanation": "出自《咏鹅》"
+    },
+    {
+      "id": "c2-029",
+      "subject": "语文",
+      "stem": "“小荷才露尖尖角”的下一句是？",
+      "options": [
+        "早有蜻蜓立上头",
+        "接天莲叶无穷碧",
+        "春江水暖鸭先知",
+        "映日荷花别样红"
+      ],
+      "answerIndex": 0,
+      "explanation": "出自《小池》"
+    },
+    {
+      "id": "c2-030",
+      "subject": "语文",
+      "stem": "“两个黄鹂鸣翠柳”的下一句是？",
+      "options": [
+        "门泊东吴万里船",
+        "一行白鹭上青天",
+        "窗含西岭千秋雪",
+        "飞流直下三千尺"
+      ],
+      "answerIndex": 1,
+      "explanation": "出自《绝句》"
+    },
+    {
+      "id": "c2-031",
+      "subject": "语文",
+      "stem": "一句话中间停顿，用什么标点？",
+      "options": [
+        "句号",
+        "问号",
+        "逗号",
+        "冒号"
+      ],
+      "answerIndex": 2,
+      "explanation": "句子中间停顿用逗号"
+    },
+    {
+      "id": "c2-032",
+      "subject": "语文",
+      "stem": "“：”这个标点叫什么？",
+      "options": [
+        "句号",
+        "分号",
+        "逗号",
+        "冒号"
+      ],
+      "answerIndex": 3,
+      "explanation": "“：”是冒号"
+    },
+    {
+      "id": "c2-033",
+      "subject": "语文",
+      "stem": "“；”这个标点叫什么？",
+      "options": [
+        "分号",
+        "冒号",
+        "顿号",
+        "逗号"
+      ],
+      "answerIndex": 0,
+      "explanation": "“；”是分号"
+    },
+    {
+      "id": "c2-034",
+      "subject": "语文",
+      "stem": "下面哪个词有错别字？",
+      "options": [
+        "正在",
+        "在见",
+        "再见",
+        "现在"
+      ],
+      "answerIndex": 1,
+      "explanation": "应写成“再见”"
+    },
+    {
+      "id": "c2-035",
+      "subject": "语文",
+      "stem": "下面哪组词写错了？",
+      "options": [
+        "已经",
+        "以前",
+        "以经",
+        "以后"
+      ],
+      "answerIndex": 2,
+      "explanation": "应写成“已经”"
+    },
+    {
+      "id": "c2-036",
+      "subject": "语文",
+      "stem": "下面词语中，哪个写错了？",
+      "options": [
+        "因为",
+        "因果",
+        "应该",
+        "因该"
+      ],
+      "answerIndex": 3,
+      "explanation": "应写成“应该”"
+    },
+    {
+      "id": "c2-037",
+      "subject": "语文",
+      "stem": "“温暖”的反义词是？",
+      "options": [
+        "寒冷",
+        "暖和",
+        "炎热",
+        "舒服"
+      ],
+      "answerIndex": 0,
+      "explanation": "温暖与寒冷相反"
+    },
+    {
+      "id": "c2-038",
+      "subject": "语文",
+      "stem": "“安静”的反义词是？",
+      "options": [
+        "寂静",
+        "吵闹",
+        "安宁",
+        "平静"
+      ],
+      "answerIndex": 1,
+      "explanation": "安静与吵闹相反"
+    },
+    {
+      "id": "c2-039",
+      "subject": "语文",
+      "stem": "“勇敢”的近义词是？",
+      "options": [
+        "胆小",
+        "害怕",
+        "大胆",
+        "紧张"
+      ],
+      "answerIndex": 2,
+      "explanation": "勇敢和大胆意思相近"
+    },
+    {
+      "id": "c2-040",
+      "subject": "语文",
+      "stem": "“立刻”的近义词是？",
+      "options": [
+        "后来",
+        "以前",
+        "慢慢",
+        "马上"
+      ],
+      "answerIndex": 3,
+      "explanation": "立刻和马上意思相近"
+    },
+    {
+      "id": "c2-041",
+      "subject": "语文",
+      "stem": "一（ ）桥",
+      "options": [
+        "座",
+        "个",
+        "条",
+        "根"
+      ],
+      "answerIndex": 0,
+      "explanation": "桥用“座”"
+    },
+    {
+      "id": "c2-042",
+      "subject": "语文",
+      "stem": "一（ ）伞",
+      "options": [
+        "条",
+        "把",
+        "只",
+        "个"
+      ],
+      "answerIndex": 1,
+      "explanation": "伞用“把”"
+    },
+    {
+      "id": "c2-043",
+      "subject": "语文",
+      "stem": "一（ ）信",
+      "options": [
+        "个",
+        "张",
+        "封",
+        "本"
+      ],
+      "answerIndex": 2,
+      "explanation": "信用“封”"
+    },
+    {
+      "id": "c2-044",
+      "subject": "语文",
+      "stem": "一（ ）河",
+      "options": [
+        "个",
+        "座",
+        "片",
+        "条"
+      ],
+      "answerIndex": 3,
+      "explanation": "河用“条”"
+    },
+    {
+      "id": "c2-045",
+      "subject": "语文",
+      "stem": "一（ ）窗户",
+      "options": [
+        "扇",
+        "个",
+        "面",
+        "块"
+      ],
+      "answerIndex": 0,
+      "explanation": "窗户用“扇”"
+    },
+    {
+      "id": "c2-046",
+      "subject": "语文",
+      "stem": "“笔”字是什么结构？",
+      "options": [
+        "独体字",
+        "上下结构",
+        "左右结构",
+        "半包围结构"
+      ],
+      "answerIndex": 1,
+      "explanation": "“笔”是上下结构"
+    },
+    {
+      "id": "c2-047",
+      "subject": "语文",
+      "stem": "“朋”字由哪两个字组成？",
+      "options": [
+        "日 + 月",
+        "月 + 日",
+        "月 + 月",
+        "人 + 人"
+      ],
+      "answerIndex": 2,
+      "explanation": "两个月组成“朋”"
+    },
+    {
+      "id": "c2-048",
+      "subject": "语文",
+      "stem": "“众”字由几个“人”组成？",
+      "options": [
+        "5 个",
+        "4 个",
+        "2 个",
+        "3 个"
+      ],
+      "answerIndex": 3,
+      "explanation": "三人为众"
+    },
+    {
+      "id": "c2-049",
+      "subject": "语文",
+      "stem": "“晶”字由几个“日”组成？",
+      "options": [
+        "3 个",
+        "4 个",
+        "2 个",
+        "5 个"
+      ],
+      "answerIndex": 0,
+      "explanation": "三日为晶"
+    },
+    {
+      "id": "c2-050",
+      "subject": "语文",
+      "stem": "“歪”字表示什么意思？",
+      "options": [
+        "很正",
+        "不正",
+        "很直",
+        "很高"
+      ],
+      "answerIndex": 1,
+      "explanation": "“歪”由“不”和“正”组成"
+    },
+    {
+      "id": "c2-051",
+      "subject": "语文",
+      "stem": "成语「掩耳盗（ ）」空缺的是？",
+      "options": [
+        "鼓",
+        "锣",
+        "铃",
+        "钟"
+      ],
+      "answerIndex": 2,
+      "explanation": "掩耳盗铃：捂住耳朵偷铃铛"
+    },
+    {
+      "id": "c2-052",
+      "subject": "语文",
+      "stem": "成语「拔苗助（ ）」空缺的是？",
+      "options": [
+        "高",
+        "大",
+        "壮",
+        "长"
+      ],
+      "answerIndex": 3,
+      "explanation": "拔苗助长：把苗拔高帮它生长"
+    },
+    {
+      "id": "c2-053",
+      "subject": "语文",
+      "stem": "成语「叶公好（ ）」空缺的是？",
+      "options": [
+        "龙",
+        "虎",
+        "马",
+        "鱼"
+      ],
+      "answerIndex": 0,
+      "explanation": "叶公好龙：表面喜欢，实际害怕"
+    },
+    {
+      "id": "c2-054",
+      "subject": "语文",
+      "stem": "成语「南辕北（ ）」空缺的是？",
+      "options": [
+        "行",
+        "辙",
+        "道",
+        "路"
+      ],
+      "answerIndex": 1,
+      "explanation": "南辕北辙：想往南却往北走"
+    },
+    {
+      "id": "c2-055",
+      "subject": "语文",
+      "stem": "成语「雪中送（ ）」空缺的是？",
+      "options": [
+        "火",
+        "暖",
+        "炭",
+        "煤"
+      ],
+      "answerIndex": 2,
+      "explanation": "雪中送炭：在别人困难时帮助他"
+    },
+    {
+      "id": "c2-056",
+      "subject": "语文",
+      "stem": "成语「一鸣惊（ ）」空缺的是？",
+      "options": [
+        "天",
+        "世",
+        "众",
+        "人"
+      ],
+      "answerIndex": 3,
+      "explanation": "一鸣惊人：平时不出众，一下子做出成绩"
+    },
+    {
+      "id": "c2-057",
+      "subject": "语文",
+      "stem": "成语「三心二（ ）」空缺的是？",
+      "options": [
+        "意",
+        "心",
+        "思",
+        "想"
+      ],
+      "answerIndex": 0,
+      "explanation": "三心二意：不专心"
+    },
+    {
+      "id": "c2-058",
+      "subject": "语文",
+      "stem": "成语「五颜六（ ）」空缺的是？",
+      "options": [
+        "种",
+        "色",
+        "彩",
+        "样"
+      ],
+      "answerIndex": 1,
+      "explanation": "五颜六色：颜色很多"
+    },
+    {
+      "id": "c2-059",
+      "subject": "语文",
+      "stem": "《登鹳雀楼》的作者是？",
+      "options": [
+        "杜甫",
+        "白居易",
+        "王之涣",
+        "李白"
+      ],
+      "answerIndex": 2,
+      "explanation": "《登鹳雀楼》是唐代王之涣所作"
+    },
+    {
+      "id": "c2-060",
+      "subject": "语文",
+      "stem": "“欲穷千里目”的下一句是？",
+      "options": [
+        "黄河入海流",
+        "白日依山尽",
+        "春风送暖入屠苏",
+        "更上一层楼"
+      ],
+      "answerIndex": 3,
+      "explanation": "出自《登鹳雀楼》"
+    },
+    {
+      "id": "c2-061",
+      "subject": "语文",
+      "stem": "“日照香炉生紫烟”出自哪首诗？",
+      "options": [
+        "《望庐山瀑布》",
+        "《静夜思》",
+        "《咏鹅》",
+        "《小池》"
+      ],
+      "answerIndex": 0,
+      "explanation": "李白《望庐山瀑布》"
+    },
+    {
+      "id": "c2-062",
+      "subject": "语文",
+      "stem": "“野火烧不尽”的下一句是？",
+      "options": [
+        "低头思故乡",
+        "春风吹又生",
+        "二月春风似剪刀",
+        "粒粒皆辛苦"
+      ],
+      "answerIndex": 1,
+      "explanation": "出自白居易《赋得古原草送别》"
+    },
+    {
+      "id": "c2-063",
+      "subject": "语文",
+      "stem": "“不知细叶谁裁出”的下一句是？",
+      "options": [
+        "万条垂下绿丝绦",
+        "碧玉妆成一树高",
+        "二月春风似剪刀",
+        "春风吹又生"
+      ],
+      "answerIndex": 2,
+      "explanation": "出自贺知章《咏柳》"
+    },
+    {
+      "id": "c2-064",
+      "subject": "语文",
+      "stem": "“长”在“长大”中读什么？",
+      "options": [
+        "cháng",
+        "zhàng",
+        "chǎng",
+        "zhǎng"
+      ],
+      "answerIndex": 3,
+      "explanation": "长大读 zhǎng dà"
+    },
+    {
+      "id": "c2-065",
+      "subject": "语文",
+      "stem": "“行”在“银行”中读什么？",
+      "options": [
+        "háng",
+        "xíng",
+        "hàng",
+        "xìng"
+      ],
+      "answerIndex": 0,
+      "explanation": "银行读 yín háng"
+    },
+    {
+      "id": "c2-066",
+      "subject": "语文",
+      "stem": "“乐”在“音乐”中读什么？",
+      "options": [
+        "luò",
+        "yuè",
+        "lè",
+        "yào"
+      ],
+      "answerIndex": 1,
+      "explanation": "音乐读 yīn yuè"
+    },
+    {
+      "id": "c2-067",
+      "subject": "语文",
+      "stem": "“种”在“种树”中读什么？",
+      "options": [
+        "chóng",
+        "zhōng",
+        "zhòng",
+        "zhǒng"
+      ],
+      "answerIndex": 2,
+      "explanation": "种树读 zhòng shù"
+    },
+    {
+      "id": "c2-068",
+      "subject": "语文",
+      "stem": "“数”在“数学”中读什么？",
+      "options": [
+        "shǔ",
+        "shuò",
+        "sù",
+        "shù"
+      ],
+      "answerIndex": 3,
+      "explanation": "数学读 shù xué"
+    },
+    {
+      "id": "c2-069",
+      "subject": "语文",
+      "stem": "“教”在“教室”中读什么？",
+      "options": [
+        "jiào",
+        "jiāo",
+        "jiǎo",
+        "jiáo"
+      ],
+      "answerIndex": 0,
+      "explanation": "教室读 jiào shì"
+    },
+    {
+      "id": "c2-070",
+      "subject": "语文",
+      "stem": "“观察”的近义词是？",
+      "options": [
+        "思考",
+        "观看",
+        "听见",
+        "感觉"
+      ],
+      "answerIndex": 1,
+      "explanation": "观察和观看意思相近"
+    },
+    {
+      "id": "c2-071",
+      "subject": "语文",
+      "stem": "“仍然”的近义词是？",
+      "options": [
+        "偶然",
+        "突然",
+        "依然",
+        "忽然"
+      ],
+      "answerIndex": 2,
+      "explanation": "仍然和依然是同义词"
+    },
+    {
+      "id": "c2-072",
+      "subject": "语文",
+      "stem": "“清楚”的近义词是？",
+      "options": [
+        "模糊",
+        "糊涂",
+        "昏暗",
+        "明白"
+      ],
+      "answerIndex": 3,
+      "explanation": "清楚和明白意思相近"
+    },
+    {
+      "id": "c2-073",
+      "subject": "语文",
+      "stem": "“忽然”的近义词是？",
+      "options": [
+        "突然",
+        "渐渐",
+        "慢慢",
+        "经常"
+      ],
+      "answerIndex": 0,
+      "explanation": "忽然和突然意思相近"
+    },
+    {
+      "id": "c2-074",
+      "subject": "语文",
+      "stem": "“勇敢”的反义词是？",
+      "options": [
+        "勇猛",
+        "胆小",
+        "坚强",
+        "大胆"
+      ],
+      "answerIndex": 1,
+      "explanation": "勇敢与胆小相对"
+    },
+    {
+      "id": "c2-075",
+      "subject": "语文",
+      "stem": "“热闹”的反义词是？",
+      "options": [
+        "繁华",
+        "快乐",
+        "冷清",
+        "喧闹"
+      ],
+      "answerIndex": 2,
+      "explanation": "热闹与冷清相对"
+    },
+    {
+      "id": "c2-076",
+      "subject": "语文",
+      "stem": "“复杂”的反义词是？",
+      "options": [
+        "困难",
+        "麻烦",
+        "详细",
+        "简单"
+      ],
+      "answerIndex": 3,
+      "explanation": "复杂与简单相对"
+    },
+    {
+      "id": "c2-077",
+      "subject": "语文",
+      "stem": "“诚实”的反义词是？",
+      "options": [
+        "虚伪",
+        "老实",
+        "真诚",
+        "善良"
+      ],
+      "answerIndex": 0,
+      "explanation": "诚实与虚伪相对"
+    },
+    {
+      "id": "c2-078",
+      "subject": "语文",
+      "stem": "一（ ）图画",
+      "options": [
+        "座",
+        "幅",
+        "张",
+        "条"
+      ],
+      "answerIndex": 1,
+      "explanation": "图画用“幅”"
+    },
+    {
+      "id": "c2-079",
+      "subject": "语文",
+      "stem": "一（ ）火车",
+      "options": [
+        "条",
+        "架",
+        "列",
+        "辆"
+      ],
+      "answerIndex": 2,
+      "explanation": "火车用“列”"
+    },
+    {
+      "id": "c2-080",
+      "subject": "语文",
+      "stem": "一（ ）葡萄",
+      "options": [
+        "颗",
+        "粒",
+        "把",
+        "串"
+      ],
+      "answerIndex": 3,
+      "explanation": "葡萄用“串”"
+    },
+    {
+      "id": "c2-081",
+      "subject": "语文",
+      "stem": "一（ ）镜子",
+      "options": [
+        "面",
+        "块",
+        "张",
+        "个"
+      ],
+      "answerIndex": 0,
+      "explanation": "镜子用“面”"
+    },
+    {
+      "id": "c2-082",
+      "subject": "语文",
+      "stem": "一（ ）棉被",
+      "options": [
+        "个",
+        "床",
+        "条",
+        "张"
+      ],
+      "answerIndex": 1,
+      "explanation": "棉被用“床”"
+    },
+    {
+      "id": "c2-083",
+      "subject": "语文",
+      "stem": "一（ ）古诗",
+      "options": [
+        "本",
+        "句",
+        "首",
+        "篇"
+      ],
+      "answerIndex": 2,
+      "explanation": "古诗用“首”"
+    },
+    {
+      "id": "c2-084",
+      "subject": "语文",
+      "stem": "表示话没说完、有省略时用什么标点？",
+      "options": [
+        "句号",
+        "问号",
+        "顿号",
+        "省略号"
+      ],
+      "answerIndex": 3,
+      "explanation": "省略号表示省略或话没说完"
+    },
+    {
+      "id": "c2-085",
+      "subject": "语文",
+      "stem": "书名用什么标点？",
+      "options": [
+        "书名号",
+        "引号",
+        "括号",
+        "破折号"
+      ],
+      "answerIndex": 0,
+      "explanation": "书名、文章名用书名号《》"
+    },
+    {
+      "id": "c2-086",
+      "subject": "语文",
+      "stem": "引号的主要作用是什么？",
+      "options": [
+        "表示列举",
+        "引用别人的话",
+        "表示停顿",
+        "表示疑问"
+      ],
+      "answerIndex": 1,
+      "explanation": "引号用来引用原话或特殊词语"
+    },
+    {
+      "id": "c2-087",
+      "subject": "语文",
+      "stem": "破折号可以表示什么？",
+      "options": [
+        "疑问",
+        "列举",
+        "解释说明",
+        "句子结束"
+      ],
+      "answerIndex": 2,
+      "explanation": "破折号常用来解释说明"
+    },
+    {
+      "id": "c2-088",
+      "subject": "语文",
+      "stem": "成语「再接再（ ）」空缺的是？",
+      "options": [
+        "励",
+        "利",
+        "立",
+        "厉"
+      ],
+      "answerIndex": 3,
+      "explanation": "正确写法是再接再厉"
+    },
+    {
+      "id": "c2-089",
+      "subject": "语文",
+      "stem": "“迫不及待”中容易写错的字是？",
+      "options": [
+        "及",
+        "待",
+        "迫",
+        "不"
+      ],
+      "answerIndex": 0,
+      "explanation": "是“及”不是“急”"
+    },
+    {
+      "id": "c2-090",
+      "subject": "语文",
+      "stem": "下面哪个词写错了？",
+      "options": [
+        "手舞足蹈",
+        "兴高彩烈",
+        "兴高采烈",
+        "欢天喜地"
+      ],
+      "answerIndex": 1,
+      "explanation": "正确写法是兴高采烈"
+    },
+    {
+      "id": "c2-091",
+      "subject": "语文",
+      "stem": "“闻”是什么结构？",
+      "options": [
+        "上下结构",
+        "全包围结构",
+        "半包围结构",
+        "左右结构"
+      ],
+      "answerIndex": 2,
+      "explanation": "“闻”是门字框，半包围结构"
+    },
+    {
+      "id": "c2-092",
+      "subject": "语文",
+      "stem": "“裹”是什么结构？",
+      "options": [
+        "左右结构",
+        "上下结构",
+        "半包围结构",
+        "上中下结构"
+      ],
+      "answerIndex": 3,
+      "explanation": "“裹”是上中下结构"
+    },
+    {
+      "id": "c2-093",
+      "subject": "语文",
+      "stem": "“树”是什么结构？",
+      "options": [
+        "左右结构",
+        "上下结构",
+        "独体字",
+        "半包围结构"
+      ],
+      "answerIndex": 0,
+      "explanation": "左边木，右边对，是左右结构"
+    },
+    {
+      "id": "c2-094",
+      "subject": "语文",
+      "stem": "“圆”是什么结构？",
+      "options": [
+        "上下结构",
+        "全包围结构",
+        "半包围结构",
+        "左右结构"
+      ],
+      "answerIndex": 1,
+      "explanation": "外面是口字框，全包围结构"
+    },
+    {
+      "id": "c2-095",
+      "subject": "语文",
+      "stem": "“闻”的部首是什么？",
+      "options": [
+        "口",
+        "心",
+        "门",
+        "耳"
+      ],
+      "answerIndex": 2,
+      "explanation": "“闻”的部首是门"
+    },
+    {
+      "id": "c2-096",
+      "subject": "语文",
+      "stem": "“斧”的部首是什么？",
+      "options": [
+        "父",
+        "八",
+        "刀",
+        "斤"
+      ],
+      "answerIndex": 3,
+      "explanation": "“斧”的部首是斤"
+    },
+    {
+      "id": "c2-097",
+      "subject": "语文",
+      "stem": "“剪”的部首是什么？",
+      "options": [
+        "刀",
+        "前",
+        "月",
+        "刂"
+      ],
+      "answerIndex": 0,
+      "explanation": "“剪”的部首是刀"
+    },
+    {
+      "id": "c2-098",
+      "subject": "语文",
+      "stem": "“讨论讨论”是什么式词语？",
+      "options": [
+        "ABAC 式",
+        "ABAB 式",
+        "AABB 式",
+        "ABB 式"
+      ],
+      "answerIndex": 1,
+      "explanation": "讨论讨论是 ABAB 式"
+    },
+    {
+      "id": "c2-099",
+      "subject": "语文",
+      "stem": "“又高又大”是什么式词语？",
+      "options": [
+        "ABAB 式",
+        "ABB 式",
+        "ABAC 式",
+        "AABB 式"
+      ],
+      "answerIndex": 2,
+      "explanation": "又高又大是 ABAC 式"
+    },
+    {
+      "id": "c2-100",
+      "subject": "语文",
+      "stem": "下面哪句是比喻句？",
+      "options": [
+        "月亮升起来了",
+        "月亮很亮",
+        "月亮在天上",
+        "月亮像一只小船"
+      ],
+      "answerIndex": 3,
+      "explanation": "把月亮比作小船，是比喻句"
     }
   ]
 }

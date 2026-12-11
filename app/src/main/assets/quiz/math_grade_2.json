@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "subject": "数学",
   "grade": 2,
   "items": [
@@ -8,12 +8,12 @@
       "subject": "数学",
       "stem": "7 × 8 = ?",
       "options": [
-        "54",
         "56",
         "58",
-        "64"
+        "64",
+        "54"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "七八五十六"
     },
     {
@@ -21,12 +21,12 @@
       "subject": "数学",
       "stem": "45 + 27 = ?",
       "options": [
-        "62",
         "70",
         "72",
-        "82"
+        "82",
+        "62"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "explanation": "45 + 27 = 72"
     },
     {
@@ -34,12 +34,12 @@
       "subject": "数学",
       "stem": "63 - 28 = ?",
       "options": [
-        "35",
-        "38",
         "41",
-        "45"
+        "45",
+        "35",
+        "38"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "63 - 28 = 35"
     },
     {
@@ -47,12 +47,12 @@
       "subject": "数学",
       "stem": "6 × 9 = ?",
       "options": [
-        "45",
-        "54",
         "56",
-        "63"
+        "63",
+        "45",
+        "54"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanation": "六九五十四"
     },
     {
@@ -60,12 +60,12 @@
       "subject": "数学",
       "stem": "100 里面有几个十？",
       "options": [
-        "5 个",
         "10 个",
         "20 个",
-        "100 个"
+        "100 个",
+        "5 个"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "100 是 10 个十"
     },
     {
@@ -99,15 +99,17 @@
       "subject": "数学",
       "stem": "90 - 45 = ?",
       "options": [
+        "55",
         "35",
         "40",
-        "45",
-        "55"
+        "45"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "explanation": "90 - 45 = 45"
     },
     {
+      "id": "m2-009",
+      "subject": "数学",
       "stem": "3 × 4 = ?",
       "options": [
         "12",
@@ -119,17 +121,21 @@
       "explanation": "答案是 12"
     },
     {
+      "id": "m2-010",
+      "subject": "数学",
       "stem": "6 × 7 = ?",
       "options": [
+        "40",
         "42",
         "44",
-        "43",
-        "40"
+        "43"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "explanation": "答案是 42"
     },
     {
+      "id": "m2-011",
+      "subject": "数学",
       "stem": "8 × 9 = ?",
       "options": [
         "70",
@@ -141,17 +147,21 @@
       "explanation": "答案是 72"
     },
     {
+      "id": "m2-012",
+      "subject": "数学",
       "stem": "5 × 5 = ?",
       "options": [
-        "25",
         "26",
         "23",
-        "27"
+        "27",
+        "25"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "explanation": "答案是 25"
     },
     {
+      "id": "m2-013",
+      "subject": "数学",
       "stem": "7 × 6 = ?",
       "options": [
         "42",
@@ -163,6 +173,8 @@
       "explanation": "答案是 42"
     },
     {
+      "id": "m2-014",
+      "subject": "数学",
       "stem": "9 × 2 = ?",
       "options": [
         "16",
@@ -174,61 +186,73 @@
       "explanation": "答案是 18"
     },
     {
+      "id": "m2-015",
+      "subject": "数学",
       "stem": "6 ÷ 2 = ?",
       "options": [
-        "3",
-        "5",
         "2",
-        "4"
-      ],
-      "answerIndex": 0,
-      "explanation": "答案是 3"
-    },
-    {
-      "stem": "8 ÷ 4 = ?",
-      "options": [
-        "1",
-        "2",
+        "4",
         "3",
-        "4"
-      ],
-      "answerIndex": 1,
-      "explanation": "答案是 2"
-    },
-    {
-      "stem": "9 ÷ 3 = ?",
-      "options": [
-        "5",
-        "2",
-        "3",
-        "4"
+        "5"
       ],
       "answerIndex": 2,
       "explanation": "答案是 3"
     },
     {
-      "stem": "12 ÷ 2 = ?",
+      "id": "m2-016",
+      "subject": "数学",
+      "stem": "8 ÷ 4 = ?",
       "options": [
-        "6",
-        "5",
-        "7",
-        "8"
-      ],
-      "answerIndex": 0,
-      "explanation": "答案是 6"
-    },
-    {
-      "stem": "10 ÷ 5 = ?",
-      "options": [
+        "3",
         "4",
         "1",
-        "3",
         "2"
       ],
       "answerIndex": 3,
       "explanation": "答案是 2"
     },
     {
+      "id": "m2-017",
+      "subject": "数学",
+      "stem": "9 ÷ 3 = ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answerIndex": 0,
+      "explanation": "答案是 3"
+    },
+    {
+      "id": "m2-018",
+      "subject": "数学",
+      "stem": "12 ÷ 2 = ?",
+      "options": [
+        "8",
+        "6",
+        "5",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "答案是 6"
+    },
+    {
+      "id": "m2-019",
+      "subject": "数学",
+      "stem": "10 ÷ 5 = ?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2,
+      "explanation": "答案是 2"
+    },
+    {
+      "id": "m2-020",
+      "subject": "数学",
       "stem": "15 ÷ 3 = ?",
       "options": [
         "6",
@@ -238,6 +262,1046 @@
       ],
       "answerIndex": 3,
       "explanation": "答案是 5"
+    },
+    {
+      "id": "m2-021",
+      "subject": "数学",
+      "stem": "4 × 6 = ?",
+      "options": [
+        "24",
+        "22",
+        "28",
+        "20"
+      ],
+      "answerIndex": 0,
+      "explanation": "四六二十四"
+    },
+    {
+      "id": "m2-022",
+      "subject": "数学",
+      "stem": "7 × 7 = ?",
+      "options": [
+        "42",
+        "49",
+        "48",
+        "56"
+      ],
+      "answerIndex": 1,
+      "explanation": "七七四十九"
+    },
+    {
+      "id": "m2-023",
+      "subject": "数学",
+      "stem": "8 × 8 = ?",
+      "options": [
+        "56",
+        "72",
+        "64",
+        "63"
+      ],
+      "answerIndex": 2,
+      "explanation": "八八六十四"
+    },
+    {
+      "id": "m2-024",
+      "subject": "数学",
+      "stem": "9 × 9 = ?",
+      "options": [
+        "72",
+        "90",
+        "80",
+        "81"
+      ],
+      "answerIndex": 3,
+      "explanation": "九九八十一"
+    },
+    {
+      "id": "m2-025",
+      "subject": "数学",
+      "stem": "2 × 8 = ?",
+      "options": [
+        "16",
+        "20",
+        "18",
+        "14"
+      ],
+      "answerIndex": 0,
+      "explanation": "二八十六"
+    },
+    {
+      "id": "m2-026",
+      "subject": "数学",
+      "stem": "5 × 9 = ?",
+      "options": [
+        "50",
+        "45",
+        "54",
+        "40"
+      ],
+      "answerIndex": 1,
+      "explanation": "五九四十五"
+    },
+    {
+      "id": "m2-027",
+      "subject": "数学",
+      "stem": "3 × 7 = ?",
+      "options": [
+        "18",
+        "27",
+        "21",
+        "24"
+      ],
+      "answerIndex": 2,
+      "explanation": "三七二十一"
+    },
+    {
+      "id": "m2-028",
+      "subject": "数学",
+      "stem": "4 × 9 = ?",
+      "options": [
+        "45",
+        "32",
+        "40",
+        "36"
+      ],
+      "answerIndex": 3,
+      "explanation": "四九三十六"
+    },
+    {
+      "id": "m2-029",
+      "subject": "数学",
+      "stem": "24 ÷ 4 = ?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "5"
+      ],
+      "answerIndex": 0,
+      "explanation": "四六二十四"
+    },
+    {
+      "id": "m2-030",
+      "subject": "数学",
+      "stem": "35 ÷ 5 = ?",
+      "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "answerIndex": 1,
+      "explanation": "五七三十五"
+    },
+    {
+      "id": "m2-031",
+      "subject": "数学",
+      "stem": "42 ÷ 6 = ?",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answerIndex": 2,
+      "explanation": "六七四十二"
+    },
+    {
+      "id": "m2-032",
+      "subject": "数学",
+      "stem": "56 ÷ 8 = ?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answerIndex": 3,
+      "explanation": "七八五十六"
+    },
+    {
+      "id": "m2-033",
+      "subject": "数学",
+      "stem": "72 ÷ 9 = ?",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "answerIndex": 0,
+      "explanation": "八九七十二"
+    },
+    {
+      "id": "m2-034",
+      "subject": "数学",
+      "stem": "54 ÷ 6 = ?",
+      "options": [
+        "6",
+        "9",
+        "8",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "六九五十四"
+    },
+    {
+      "id": "m2-035",
+      "subject": "数学",
+      "stem": "48 + 26 = ?",
+      "options": [
+        "64",
+        "84",
+        "74",
+        "72"
+      ],
+      "answerIndex": 2,
+      "explanation": "48 + 26 = 74"
+    },
+    {
+      "id": "m2-036",
+      "subject": "数学",
+      "stem": "85 - 37 = ?",
+      "options": [
+        "38",
+        "58",
+        "52",
+        "48"
+      ],
+      "answerIndex": 3,
+      "explanation": "85 - 37 = 48"
+    },
+    {
+      "id": "m2-037",
+      "subject": "数学",
+      "stem": "56 + 29 = ?",
+      "options": [
+        "85",
+        "84",
+        "95",
+        "75"
+      ],
+      "answerIndex": 0,
+      "explanation": "56 + 29 = 85"
+    },
+    {
+      "id": "m2-038",
+      "subject": "数学",
+      "stem": "100 - 64 = ?",
+      "options": [
+        "46",
+        "36",
+        "26",
+        "44"
+      ],
+      "answerIndex": 1,
+      "explanation": "100 - 64 = 36"
+    },
+    {
+      "id": "m2-039",
+      "subject": "数学",
+      "stem": "38 + 47 = ?",
+      "options": [
+        "83",
+        "95",
+        "85",
+        "75"
+      ],
+      "answerIndex": 2,
+      "explanation": "38 + 47 = 85"
+    },
+    {
+      "id": "m2-040",
+      "subject": "数学",
+      "stem": "90 - 26 = ?",
+      "options": [
+        "74",
+        "66",
+        "54",
+        "64"
+      ],
+      "answerIndex": 3,
+      "explanation": "90 - 26 = 64"
+    },
+    {
+      "id": "m2-041",
+      "subject": "数学",
+      "stem": "6 × 7 + 8 = ?",
+      "options": [
+        "50",
+        "48",
+        "56",
+        "42"
+      ],
+      "answerIndex": 0,
+      "explanation": "6 × 7 = 42，再加 8 得 50"
+    },
+    {
+      "id": "m2-042",
+      "subject": "数学",
+      "stem": "45 - 6 × 4 = ?",
+      "options": [
+        "24",
+        "21",
+        "39",
+        "29"
+      ],
+      "answerIndex": 1,
+      "explanation": "6 × 4 = 24，45 - 24 = 21"
+    },
+    {
+      "id": "m2-043",
+      "subject": "数学",
+      "stem": "10 个十是多少？",
+      "options": [
+        "10",
+        "1000",
+        "100",
+        "50"
+      ],
+      "answerIndex": 2,
+      "explanation": "10 个十是 100"
+    },
+    {
+      "id": "m2-044",
+      "subject": "数学",
+      "stem": "1 米 = ( ) 厘米",
+      "options": [
+        "10",
+        "1000",
+        "50",
+        "100"
+      ],
+      "answerIndex": 3,
+      "explanation": "1 米等于 100 厘米"
+    },
+    {
+      "id": "m2-045",
+      "subject": "数学",
+      "stem": "1 时 = ( ) 分",
+      "options": [
+        "60",
+        "100",
+        "50",
+        "30"
+      ],
+      "answerIndex": 0,
+      "explanation": "1 时等于 60 分"
+    },
+    {
+      "id": "m2-046",
+      "subject": "数学",
+      "stem": "半小时 = ( ) 分",
+      "options": [
+        "50",
+        "30",
+        "60",
+        "15"
+      ],
+      "answerIndex": 1,
+      "explanation": "半小时是 30 分"
+    },
+    {
+      "id": "m2-047",
+      "subject": "数学",
+      "stem": "7 × 8 ○ 60，○ 里填什么？",
+      "options": [
+        "≠",
+        ">",
+        "<",
+        "="
+      ],
+      "answerIndex": 2,
+      "explanation": "7 × 8 = 56，56 比 60 小"
+    },
+    {
+      "id": "m2-048",
+      "subject": "数学",
+      "stem": "3、6、9、12、( )，括号里填几？",
+      "options": [
+        "13",
+        "16",
+        "14",
+        "15"
+      ],
+      "answerIndex": 3,
+      "explanation": "每次多 3，下一个是 15"
+    },
+    {
+      "id": "m2-049",
+      "subject": "数学",
+      "stem": "每盒装 6 个鸡蛋，4 盒一共多少个？",
+      "options": [
+        "24",
+        "28",
+        "10",
+        "18"
+      ],
+      "answerIndex": 0,
+      "explanation": "6 × 4 = 24 个"
+    },
+    {
+      "id": "m2-050",
+      "subject": "数学",
+      "stem": "24 个苹果平均分给 4 个小朋友，每人几个？",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "24 ÷ 4 = 6 个"
+    },
+    {
+      "id": "m2-051",
+      "subject": "数学",
+      "stem": "3 × 6 = ?",
+      "options": [
+        "22",
+        "16",
+        "18",
+        "20"
+      ],
+      "answerIndex": 2,
+      "explanation": "6 个 3 是 18"
+    },
+    {
+      "id": "m2-052",
+      "subject": "数学",
+      "stem": "4 × 7 = ?",
+      "options": [
+        "30",
+        "32",
+        "26",
+        "28"
+      ],
+      "answerIndex": 3,
+      "explanation": "7 个 4 是 28"
+    },
+    {
+      "id": "m2-053",
+      "subject": "数学",
+      "stem": "5 × 8 = ?",
+      "options": [
+        "40",
+        "42",
+        "44",
+        "38"
+      ],
+      "answerIndex": 0,
+      "explanation": "8 个 5 是 40"
+    },
+    {
+      "id": "m2-054",
+      "subject": "数学",
+      "stem": "6 × 8 = ?",
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "answerIndex": 1,
+      "explanation": "8 个 6 是 48"
+    },
+    {
+      "id": "m2-055",
+      "subject": "数学",
+      "stem": "7 × 9 = ?",
+      "options": [
+        "67",
+        "61",
+        "63",
+        "65"
+      ],
+      "answerIndex": 2,
+      "explanation": "9 个 7 是 63"
+    },
+    {
+      "id": "m2-056",
+      "subject": "数学",
+      "stem": "8 × 6 = ?",
+      "options": [
+        "50",
+        "52",
+        "46",
+        "48"
+      ],
+      "answerIndex": 3,
+      "explanation": "6 个 8 是 48"
+    },
+    {
+      "id": "m2-057",
+      "subject": "数学",
+      "stem": "9 × 4 = ?",
+      "options": [
+        "36",
+        "38",
+        "40",
+        "34"
+      ],
+      "answerIndex": 0,
+      "explanation": "4 个 9 是 36"
+    },
+    {
+      "id": "m2-058",
+      "subject": "数学",
+      "stem": "2 × 9 = ?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "22"
+      ],
+      "answerIndex": 1,
+      "explanation": "9 个 2 是 18"
+    },
+    {
+      "id": "m2-059",
+      "subject": "数学",
+      "stem": "42 ÷ 7 = ?",
+      "options": [
+        "8",
+        "9",
+        "6",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "42 里面有 7 个 6"
+    },
+    {
+      "id": "m2-060",
+      "subject": "数学",
+      "stem": "56 ÷ 7 = ?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "answerIndex": 3,
+      "explanation": "56 里面有 7 个 8"
+    },
+    {
+      "id": "m2-061",
+      "subject": "数学",
+      "stem": "63 ÷ 9 = ?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answerIndex": 0,
+      "explanation": "63 里面有 9 个 7"
+    },
+    {
+      "id": "m2-062",
+      "subject": "数学",
+      "stem": "45 ÷ 5 = ?",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "answerIndex": 1,
+      "explanation": "45 里面有 5 个 9"
+    },
+    {
+      "id": "m2-063",
+      "subject": "数学",
+      "stem": "32 ÷ 4 = ?",
+      "options": [
+        "10",
+        "11",
+        "8",
+        "9"
+      ],
+      "answerIndex": 2,
+      "explanation": "32 里面有 4 个 8"
+    },
+    {
+      "id": "m2-064",
+      "subject": "数学",
+      "stem": "28 ÷ 7 = ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "answerIndex": 3,
+      "explanation": "28 里面有 7 个 4"
+    },
+    {
+      "id": "m2-065",
+      "subject": "数学",
+      "stem": "81 ÷ 9 = ?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answerIndex": 0,
+      "explanation": "81 里面有 9 个 9"
+    },
+    {
+      "id": "m2-066",
+      "subject": "数学",
+      "stem": "36 ÷ 4 = ?",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "11"
+      ],
+      "answerIndex": 1,
+      "explanation": "36 里面有 4 个 9"
+    },
+    {
+      "id": "m2-067",
+      "subject": "数学",
+      "stem": "37 + 45 = ?",
+      "options": [
+        "92",
+        "72",
+        "82",
+        "83"
+      ],
+      "answerIndex": 2,
+      "explanation": "个位加个位，十位加十位"
+    },
+    {
+      "id": "m2-068",
+      "subject": "数学",
+      "stem": "58 + 26 = ?",
+      "options": [
+        "85",
+        "94",
+        "74",
+        "84"
+      ],
+      "answerIndex": 3,
+      "explanation": "个位加个位，十位加十位"
+    },
+    {
+      "id": "m2-069",
+      "subject": "数学",
+      "stem": "49 + 38 = ?",
+      "options": [
+        "87",
+        "88",
+        "97",
+        "77"
+      ],
+      "answerIndex": 0,
+      "explanation": "个位加个位，十位加十位"
+    },
+    {
+      "id": "m2-070",
+      "subject": "数学",
+      "stem": "67 + 25 = ?",
+      "options": [
+        "82",
+        "92",
+        "93",
+        "102"
+      ],
+      "answerIndex": 1,
+      "explanation": "个位加个位，十位加十位"
+    },
+    {
+      "id": "m2-071",
+      "subject": "数学",
+      "stem": "72 - 38 = ?",
+      "options": [
+        "33",
+        "35",
+        "34",
+        "44"
+      ],
+      "answerIndex": 2,
+      "explanation": "不够减时向前一位借 1"
+    },
+    {
+      "id": "m2-072",
+      "subject": "数学",
+      "stem": "91 - 47 = ?",
+      "options": [
+        "54",
+        "43",
+        "45",
+        "44"
+      ],
+      "answerIndex": 3,
+      "explanation": "不够减时向前一位借 1"
+    },
+    {
+      "id": "m2-073",
+      "subject": "数学",
+      "stem": "64 - 29 = ?",
+      "options": [
+        "35",
+        "45",
+        "34",
+        "36"
+      ],
+      "answerIndex": 0,
+      "explanation": "不够减时向前一位借 1"
+    },
+    {
+      "id": "m2-074",
+      "subject": "数学",
+      "stem": "100 - 58 = ?",
+      "options": [
+        "43",
+        "42",
+        "52",
+        "41"
+      ],
+      "answerIndex": 1,
+      "explanation": "不够减时向前一位借 1"
+    },
+    {
+      "id": "m2-075",
+      "subject": "数学",
+      "stem": "4 × 8 + 6 = ?",
+      "options": [
+        "36",
+        "48",
+        "38",
+        "40"
+      ],
+      "answerIndex": 2,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-076",
+      "subject": "数学",
+      "stem": "7 × 6 - 9 = ?",
+      "options": [
+        "35",
+        "31",
+        "43",
+        "33"
+      ],
+      "answerIndex": 3,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-077",
+      "subject": "数学",
+      "stem": "5 × 9 + 7 = ?",
+      "options": [
+        "52",
+        "54",
+        "50",
+        "62"
+      ],
+      "answerIndex": 0,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-078",
+      "subject": "数学",
+      "stem": "9 × 9 - 20 = ?",
+      "options": [
+        "71",
+        "61",
+        "63",
+        "59"
+      ],
+      "answerIndex": 1,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-079",
+      "subject": "数学",
+      "stem": "6 × 6 + 18 = ?",
+      "options": [
+        "52",
+        "64",
+        "54",
+        "56"
+      ],
+      "answerIndex": 2,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-080",
+      "subject": "数学",
+      "stem": "8 × 7 - 15 = ?",
+      "options": [
+        "43",
+        "39",
+        "51",
+        "41"
+      ],
+      "answerIndex": 3,
+      "explanation": "先算乘法，再算加减"
+    },
+    {
+      "id": "m2-081",
+      "subject": "数学",
+      "stem": "2 米 = ( ) 厘米",
+      "options": [
+        "200 厘米",
+        "2000 厘米",
+        "2 厘米",
+        "20 厘米"
+      ],
+      "answerIndex": 0,
+      "explanation": "1 米 = 100 厘米"
+    },
+    {
+      "id": "m2-082",
+      "subject": "数学",
+      "stem": "300 厘米 = ( ) 米",
+      "options": [
+        "13 米",
+        "3 米",
+        "30 米",
+        "300 米"
+      ],
+      "answerIndex": 1,
+      "explanation": "100 厘米 = 1 米"
+    },
+    {
+      "id": "m2-083",
+      "subject": "数学",
+      "stem": "5 米 = ( ) 厘米",
+      "options": [
+        "15 厘米",
+        "50 厘米",
+        "500 厘米",
+        "5000 厘米"
+      ],
+      "answerIndex": 2,
+      "explanation": "1 米 = 100 厘米"
+    },
+    {
+      "id": "m2-084",
+      "subject": "数学",
+      "stem": "量课桌的长度，用什么单位合适？",
+      "options": [
+        "千米",
+        "时",
+        "米",
+        "厘米"
+      ],
+      "answerIndex": 3,
+      "explanation": "课桌约 60 厘米，用厘米"
+    },
+    {
+      "id": "m2-085",
+      "subject": "数学",
+      "stem": "量操场跑道，用什么单位合适？",
+      "options": [
+        "米",
+        "分",
+        "角",
+        "厘米"
+      ],
+      "answerIndex": 0,
+      "explanation": "跑道较长，用米"
+    },
+    {
+      "id": "m2-086",
+      "subject": "数学",
+      "stem": "2 时 = ( ) 分",
+      "options": [
+        "60 分",
+        "120 分",
+        "200 分",
+        "20 分"
+      ],
+      "answerIndex": 1,
+      "explanation": "1 时 = 60 分"
+    },
+    {
+      "id": "m2-087",
+      "subject": "数学",
+      "stem": "1 时 30 分 = ( ) 分",
+      "options": [
+        "30 分",
+        "60 分",
+        "90 分",
+        "130 分"
+      ],
+      "answerIndex": 2,
+      "explanation": "60 + 30 = 90"
+    },
+    {
+      "id": "m2-088",
+      "subject": "数学",
+      "stem": "一刻钟是多少分？",
+      "options": [
+        "30 分",
+        "45 分",
+        "10 分",
+        "15 分"
+      ],
+      "answerIndex": 3,
+      "explanation": "一刻钟是 15 分"
+    },
+    {
+      "id": "m2-089",
+      "subject": "数学",
+      "stem": "3 的 4 倍是多少？",
+      "options": [
+        "12",
+        "34",
+        "43",
+        "7"
+      ],
+      "answerIndex": 0,
+      "explanation": "求几倍用乘法：3 × 4 = 12"
+    },
+    {
+      "id": "m2-090",
+      "subject": "数学",
+      "stem": "6 的 5 倍是多少？",
+      "options": [
+        "25",
+        "30",
+        "56",
+        "11"
+      ],
+      "answerIndex": 1,
+      "explanation": "6 × 5 = 30"
+    },
+    {
+      "id": "m2-091",
+      "subject": "数学",
+      "stem": "8 是 2 的几倍？",
+      "options": [
+        "16 倍",
+        "2 倍",
+        "4 倍",
+        "6 倍"
+      ],
+      "answerIndex": 2,
+      "explanation": "8 ÷ 2 = 4"
+    },
+    {
+      "id": "m2-092",
+      "subject": "数学",
+      "stem": "二年级 3 个班，每班 8 人参加合唱，一共多少人？",
+      "options": [
+        "38 人",
+        "11 人",
+        "16 人",
+        "24 人"
+      ],
+      "answerIndex": 3,
+      "explanation": "3 × 8 = 24"
+    },
+    {
+      "id": "m2-093",
+      "subject": "数学",
+      "stem": "36 个气球平均分给 4 个小组，每组几个？",
+      "options": [
+        "9 个",
+        "32 个",
+        "6 个",
+        "8 个"
+      ],
+      "answerIndex": 0,
+      "explanation": "36 ÷ 4 = 9"
+    },
+    {
+      "id": "m2-094",
+      "subject": "数学",
+      "stem": "一本书 8 元，买 5 本一共要多少元？",
+      "options": [
+        "35 元",
+        "40 元",
+        "45 元",
+        "13 元"
+      ],
+      "answerIndex": 1,
+      "explanation": "8 × 5 = 40"
+    },
+    {
+      "id": "m2-095",
+      "subject": "数学",
+      "stem": "小华每天读 6 页，7 天一共读多少页？",
+      "options": [
+        "13 页",
+        "36 页",
+        "42 页",
+        "48 页"
+      ],
+      "answerIndex": 2,
+      "explanation": "6 × 7 = 42"
+    },
+    {
+      "id": "m2-096",
+      "subject": "数学",
+      "stem": "45 名同学去春游，每辆车坐 9 人，需要几辆车？",
+      "options": [
+        "6 辆",
+        "9 辆",
+        "4 辆",
+        "5 辆"
+      ],
+      "answerIndex": 3,
+      "explanation": "45 ÷ 9 = 5"
+    },
+    {
+      "id": "m2-097",
+      "subject": "数学",
+      "stem": "一根绳子长 2 米，剪去 60 厘米，还剩多少厘米？",
+      "options": [
+        "140 厘米",
+        "198 厘米",
+        "40 厘米",
+        "60 厘米"
+      ],
+      "answerIndex": 0,
+      "explanation": "2 米 = 200 厘米，200 - 60 = 140"
+    },
+    {
+      "id": "m2-098",
+      "subject": "数学",
+      "stem": "1、4、9、16、( )，括号里填几？",
+      "options": [
+        "24",
+        "25",
+        "36",
+        "20"
+      ],
+      "answerIndex": 1,
+      "explanation": "分别是 1×1、2×2、3×3、4×4、5×5"
+    },
+    {
+      "id": "m2-099",
+      "subject": "数学",
+      "stem": "一个长方形有几条边？",
+      "options": [
+        "6 条",
+        "3 条",
+        "4 条",
+        "5 条"
+      ],
+      "answerIndex": 2,
+      "explanation": "长方形有四条边，对边相等"
+    },
+    {
+      "id": "m2-100",
+      "subject": "数学",
+      "stem": "正方体有几个面？",
+      "options": [
+        "8 个",
+        "4 个",
+        "5 个",
+        "6 个"
+      ],
+      "answerIndex": 3,
+      "explanation": "正方体有 6 个面"
     }
   ]
 }

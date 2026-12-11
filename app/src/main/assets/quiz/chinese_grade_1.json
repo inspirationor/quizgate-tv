@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "subject": "语文",
   "grade": 1,
   "items": [
@@ -8,12 +8,12 @@
       "subject": "语文",
       "stem": "“日”字有几笔？",
       "options": [
-        "3 笔",
         "4 笔",
         "5 笔",
-        "6 笔"
+        "6 笔",
+        "3 笔"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanation": "“日”是 4 笔"
     },
     {
@@ -34,12 +34,12 @@
       "subject": "语文",
       "stem": "“上”的反义词是什么？",
       "options": [
+        "里",
         "左",
         "下",
-        "前",
-        "里"
+        "前"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanation": "上与下相对"
     },
     {
@@ -47,12 +47,12 @@
       "subject": "语文",
       "stem": "一（ ）铅笔，括号里用什么量词？",
       "options": [
+        "条",
         "个",
         "只",
-        "支",
-        "条"
+        "支"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "explanation": "细长的笔用“支”"
     },
     {
@@ -86,12 +86,12 @@
       "subject": "语文",
       "stem": "“人”字加一笔可以变成哪个字？",
       "options": [
-        "大",
-        "天",
         "木",
-        "水"
+        "水",
+        "大",
+        "天"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "explanation": "人加一横就是“大”"
     },
     {
@@ -99,70 +99,82 @@
       "subject": "语文",
       "stem": "“月”字有几笔？",
       "options": [
-        "3 笔",
-        "4 笔",
-        "5 笔",
-        "6 笔"
-      ],
-      "answerIndex": 1,
-      "explanation": "“月”是 4 笔"
-    },
-    {
-      "stem": "“木”字有几笔？",
-      "options": [
-        "5 笔",
-        "4 笔",
-        "6 笔",
-        "3 笔"
-      ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「4 笔」"
-    },
-    {
-      "stem": "“火”字有几笔？",
-      "options": [
-        "3 笔",
         "5 笔",
         "6 笔",
+        "3 笔",
         "4 笔"
       ],
       "answerIndex": 3,
-      "explanation": "正确答案是「4 笔」"
+      "explanation": "“月”是 4 笔"
     },
     {
-      "stem": "“左”的反义词是？",
+      "id": "c1-009",
+      "subject": "语文",
+      "stem": "“木”字有几笔？",
       "options": [
-        "右",
-        "下",
-        "上",
-        "前"
+        "4 笔",
+        "6 笔",
+        "3 笔",
+        "5 笔"
       ],
       "answerIndex": 0,
-      "explanation": "正确答案是「右」"
+      "explanation": ""
     },
     {
+      "id": "c1-010",
+      "subject": "语文",
+      "stem": "“火”字有几笔？",
+      "options": [
+        "6 笔",
+        "4 笔",
+        "3 笔",
+        "5 笔"
+      ],
+      "answerIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": "c1-011",
+      "subject": "语文",
+      "stem": "“左”的反义词是？",
+      "options": [
+        "上",
+        "前",
+        "右",
+        "下"
+      ],
+      "answerIndex": 2,
+      "explanation": ""
+    },
+    {
+      "id": "c1-012",
+      "subject": "语文",
       "stem": "“来”的反义词是？",
       "options": [
-        "走",
-        "去",
         "回",
-        "到"
+        "到",
+        "走",
+        "去"
       ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「去」"
+      "answerIndex": 3,
+      "explanation": ""
     },
     {
+      "id": "c1-013",
+      "subject": "语文",
       "stem": "一（ ）小鸟，括号里用什么量词？",
       "options": [
-        "头",
         "只",
         "条",
-        "个"
+        "个",
+        "头"
       ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「只」"
+      "answerIndex": 0,
+      "explanation": ""
     },
     {
+      "id": "c1-014",
+      "subject": "语文",
       "stem": "一（ ）牛，括号里用什么量词？",
       "options": [
         "匹",
@@ -171,9 +183,11 @@
         "只"
       ],
       "answerIndex": 1,
-      "explanation": "正确答案是「头」"
+      "explanation": ""
     },
     {
+      "id": "c1-015",
+      "subject": "语文",
       "stem": "“天”的拼音是？",
       "options": [
         "tian",
@@ -182,31 +196,37 @@
         "tián"
       ],
       "answerIndex": 2,
-      "explanation": "正确答案是「tiān」"
+      "explanation": ""
     },
     {
+      "id": "c1-016",
+      "subject": "语文",
       "stem": "“花”的拼音是？",
       "options": [
-        "fā",
-        "huā",
         "hā",
-        "huá"
+        "huá",
+        "fā",
+        "huā"
       ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「huā」"
+      "answerIndex": 3,
+      "explanation": ""
     },
     {
+      "id": "c1-017",
+      "subject": "语文",
       "stem": "“口”字加一笔可以变成哪个字？",
       "options": [
-        "大",
         "日",
         "人",
-        "木"
+        "木",
+        "大"
       ],
-      "answerIndex": 1,
-      "explanation": "正确答案是「日」"
+      "answerIndex": 0,
+      "explanation": ""
     },
     {
+      "id": "c1-018",
+      "subject": "语文",
       "stem": "“二”字加一笔可以变成哪个字？",
       "options": [
         "干",
@@ -215,29 +235,1073 @@
         "十"
       ],
       "answerIndex": 1,
-      "explanation": "正确答案是「三」"
+      "explanation": ""
     },
     {
+      "id": "c1-019",
+      "subject": "语文",
       "stem": "下面哪个字是左右结构？",
       "options": [
-        "田",
         "山",
         "日",
-        "明"
+        "明",
+        "田"
       ],
-      "answerIndex": 3,
-      "explanation": "正确答案是「明」"
+      "answerIndex": 2,
+      "explanation": ""
     },
     {
+      "id": "c1-020",
+      "subject": "语文",
       "stem": "“白”的反义词是？",
       "options": [
+        "红",
         "黄",
         "灰",
-        "黑",
+        "黑"
+      ],
+      "answerIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": "c1-021",
+      "subject": "语文",
+      "stem": "“高兴”的近义词是？",
+      "options": [
+        "开心",
+        "着急",
+        "难过",
+        "生气"
+      ],
+      "answerIndex": 0,
+      "explanation": "高兴和开心意思相近"
+    },
+    {
+      "id": "c1-022",
+      "subject": "语文",
+      "stem": "“美丽”的近义词是？",
+      "options": [
+        "丑陋",
+        "漂亮",
+        "难看",
+        "普通"
+      ],
+      "answerIndex": 1,
+      "explanation": "美丽和漂亮意思相近"
+    },
+    {
+      "id": "c1-023",
+      "subject": "语文",
+      "stem": "“高兴”的反义词是？",
+      "options": [
+        "快乐",
+        "开心",
+        "难过",
+        "兴奋"
+      ],
+      "answerIndex": 2,
+      "explanation": "高兴和难过意思相反"
+    },
+    {
+      "id": "c1-024",
+      "subject": "语文",
+      "stem": "“多”的反义词是？",
+      "options": [
+        "大",
+        "高",
+        "长",
+        "少"
+      ],
+      "answerIndex": 3,
+      "explanation": "多与少相对"
+    },
+    {
+      "id": "c1-025",
+      "subject": "语文",
+      "stem": "“前”的反义词是？",
+      "options": [
+        "后",
+        "上",
+        "左",
+        "右"
+      ],
+      "answerIndex": 0,
+      "explanation": "前与后相对"
+    },
+    {
+      "id": "c1-026",
+      "subject": "语文",
+      "stem": "“远”的反义词是？",
+      "options": [
+        "长",
+        "近",
+        "快",
+        "高"
+      ],
+      "answerIndex": 1,
+      "explanation": "远与近相对"
+    },
+    {
+      "id": "c1-027",
+      "subject": "语文",
+      "stem": "“开”的反义词是？",
+      "options": [
+        "拉",
+        "推",
+        "关",
+        "走"
+      ],
+      "answerIndex": 2,
+      "explanation": "开与关相对"
+    },
+    {
+      "id": "c1-028",
+      "subject": "语文",
+      "stem": "“早”的反义词是？",
+      "options": [
+        "慢",
+        "快",
+        "夜",
+        "晚"
+      ],
+      "answerIndex": 3,
+      "explanation": "早与晚相对"
+    },
+    {
+      "id": "c1-029",
+      "subject": "语文",
+      "stem": "“出”的反义词是？",
+      "options": [
+        "入",
+        "来",
+        "上",
+        "走"
+      ],
+      "answerIndex": 0,
+      "explanation": "出与入相对"
+    },
+    {
+      "id": "c1-030",
+      "subject": "语文",
+      "stem": "《静夜思》的作者是谁？",
+      "options": [
+        "白居易",
+        "李白",
+        "王维",
+        "杜甫"
+      ],
+      "answerIndex": 1,
+      "explanation": "《静夜思》是李白写的"
+    },
+    {
+      "id": "c1-031",
+      "subject": "语文",
+      "stem": "“床前明月光”的下一句是？",
+      "options": [
+        "举头望明月",
+        "低头思故乡",
+        "疑是地上霜",
+        "春风吹又生"
+      ],
+      "answerIndex": 2,
+      "explanation": "出自《静夜思》"
+    },
+    {
+      "id": "c1-032",
+      "subject": "语文",
+      "stem": "“春眠不觉晓”的下一句是？",
+      "options": [
+        "花落知多少",
+        "低头思故乡",
+        "夜来风雨声",
+        "处处闻啼鸟"
+      ],
+      "answerIndex": 3,
+      "explanation": "出自《春晓》"
+    },
+    {
+      "id": "c1-033",
+      "subject": "语文",
+      "stem": "“锄禾日当午”的下一句是？",
+      "options": [
+        "汗滴禾下土",
+        "谁知盘中餐",
+        "粒粒皆辛苦",
+        "春种一粒粟"
+      ],
+      "answerIndex": 0,
+      "explanation": "出自《悯农》"
+    },
+    {
+      "id": "c1-034",
+      "subject": "语文",
+      "stem": "陈述句说完了，末尾用什么标点？",
+      "options": [
+        "逗号",
+        "句号",
+        "感叹号",
+        "问号"
+      ],
+      "answerIndex": 1,
+      "explanation": "陈述句末尾用句号"
+    },
+    {
+      "id": "c1-035",
+      "subject": "语文",
+      "stem": "表示疑问的句子，末尾用什么标点？",
+      "options": [
+        "感叹号",
+        "句号",
+        "问号",
+        "逗号"
+      ],
+      "answerIndex": 2,
+      "explanation": "疑问句末尾用问号"
+    },
+    {
+      "id": "c1-036",
+      "subject": "语文",
+      "stem": "表示强烈感情的句子，末尾用什么标点？",
+      "options": [
+        "问号",
+        "句号",
+        "逗号",
+        "感叹号"
+      ],
+      "answerIndex": 3,
+      "explanation": "感叹句末尾用感叹号"
+    },
+    {
+      "id": "c1-037",
+      "subject": "语文",
+      "stem": "一（ ）白云",
+      "options": [
+        "朵",
+        "只",
+        "条",
+        "片"
+      ],
+      "answerIndex": 0,
+      "explanation": "云用“朵”"
+    },
+    {
+      "id": "c1-038",
+      "subject": "语文",
+      "stem": "一（ ）大象",
+      "options": [
+        "只",
+        "头",
+        "条",
+        "匹"
+      ],
+      "answerIndex": 1,
+      "explanation": "大象用“头”"
+    },
+    {
+      "id": "c1-039",
+      "subject": "语文",
+      "stem": "一（ ）小鱼",
+      "options": [
+        "只",
+        "片",
+        "条",
+        "头"
+      ],
+      "answerIndex": 2,
+      "explanation": "鱼用“条”"
+    },
+    {
+      "id": "c1-040",
+      "subject": "语文",
+      "stem": "一（ ）树叶",
+      "options": [
+        "个",
+        "朵",
+        "条",
+        "片"
+      ],
+      "answerIndex": 3,
+      "explanation": "树叶用“片”"
+    },
+    {
+      "id": "c1-041",
+      "subject": "语文",
+      "stem": "“山”的拼音是？",
+      "options": [
+        "shān",
+        "shàn",
+        "shuān",
+        "sān"
+      ],
+      "answerIndex": 0,
+      "explanation": "山读 shān"
+    },
+    {
+      "id": "c1-042",
+      "subject": "语文",
+      "stem": "“火”的拼音是？",
+      "options": [
+        "fuǒ",
+        "huǒ",
+        "huō",
+        "hǒu"
+      ],
+      "answerIndex": 1,
+      "explanation": "火读 huǒ"
+    },
+    {
+      "id": "c1-043",
+      "subject": "语文",
+      "stem": "“鸟”的拼音是？",
+      "options": [
+        "niào",
+        "miǎo",
+        "niǎo",
+        "liǎo"
+      ],
+      "answerIndex": 2,
+      "explanation": "鸟读 niǎo"
+    },
+    {
+      "id": "c1-044",
+      "subject": "语文",
+      "stem": "“手”字有几笔？",
+      "options": [
+        "3 笔",
+        "5 笔",
+        "6 笔",
+        "4 笔"
+      ],
+      "answerIndex": 3,
+      "explanation": "“手”是 4 笔"
+    },
+    {
+      "id": "c1-045",
+      "subject": "语文",
+      "stem": "“心”字有几笔？",
+      "options": [
+        "4 笔",
+        "3 笔",
+        "6 笔",
+        "5 笔"
+      ],
+      "answerIndex": 0,
+      "explanation": "“心”是 4 笔"
+    },
+    {
+      "id": "c1-046",
+      "subject": "语文",
+      "stem": "“大”字加一点可以变成哪个字？",
+      "options": [
+        "木",
+        "太",
+        "天",
+        "夫"
+      ],
+      "answerIndex": 1,
+      "explanation": "大加一点是“太”"
+    },
+    {
+      "id": "c1-047",
+      "subject": "语文",
+      "stem": "“木”字下面加一横可以变成哪个字？",
+      "options": [
+        "禾",
+        "未",
+        "本",
+        "末"
+      ],
+      "answerIndex": 2,
+      "explanation": "木下面加一横是“本”"
+    },
+    {
+      "id": "c1-048",
+      "subject": "语文",
+      "stem": "下面哪个字是上下结构？",
+      "options": [
+        "明",
+        "林",
+        "河",
+        "早"
+      ],
+      "answerIndex": 3,
+      "explanation": "“早”是上下结构"
+    },
+    {
+      "id": "c1-049",
+      "subject": "语文",
+      "stem": "“日”可以组成下面哪个词？",
+      "options": [
+        "日出",
+        "火苗",
+        "山水",
+        "木头"
+      ],
+      "answerIndex": 0,
+      "explanation": "“日出”里有“日”字"
+    },
+    {
+      "id": "c1-050",
+      "subject": "语文",
+      "stem": "“月”可以组成下面哪个词？",
+      "options": [
+        "火苗",
+        "月亮",
+        "山水",
+        "木头"
+      ],
+      "answerIndex": 1,
+      "explanation": "“月亮”里有“月”字"
+    },
+    {
+      "id": "c1-051",
+      "subject": "语文",
+      "stem": "下面哪个是声母？",
+      "options": [
+        "o",
+        "e",
+        "b",
+        "a"
+      ],
+      "answerIndex": 2,
+      "explanation": "b 是声母，a o e 是韵母"
+    },
+    {
+      "id": "c1-052",
+      "subject": "语文",
+      "stem": "下面哪个是韵母？",
+      "options": [
+        "b",
+        "p",
+        "m",
+        "a"
+      ],
+      "answerIndex": 3,
+      "explanation": "a 是韵母，b p m 是声母"
+    },
+    {
+      "id": "c1-053",
+      "subject": "语文",
+      "stem": "“妈”的拼音是？",
+      "options": [
+        "mā",
+        "má",
+        "mǎ",
+        "mà"
+      ],
+      "answerIndex": 0,
+      "explanation": "“妈”读第一声 mā"
+    },
+    {
+      "id": "c1-054",
+      "subject": "语文",
+      "stem": "“花”的拼音是第几声？",
+      "options": [
+        "第四声",
+        "第一声",
+        "第二声",
+        "第三声"
+      ],
+      "answerIndex": 1,
+      "explanation": "huā 是第一声"
+    },
+    {
+      "id": "c1-055",
+      "subject": "语文",
+      "stem": "“日”字的第一笔是什么？",
+      "options": [
+        "横",
+        "撇",
+        "竖",
+        "横折"
+      ],
+      "answerIndex": 2,
+      "explanation": "“日”的笔顺是竖、横折、横、横"
+    },
+    {
+      "id": "c1-056",
+      "subject": "语文",
+      "stem": "“小”字的第一笔是什么？",
+      "options": [
+        "撇",
+        "点",
+        "横",
+        "竖钩"
+      ],
+      "answerIndex": 3,
+      "explanation": "“小”的笔顺是竖钩、撇、点"
+    },
+    {
+      "id": "c1-057",
+      "subject": "语文",
+      "stem": "“水”字的第一笔是什么？",
+      "options": [
+        "竖钩",
+        "横撇",
+        "撇",
+        "捺"
+      ],
+      "answerIndex": 0,
+      "explanation": "“水”的笔顺是竖钩、横撇、撇、捺"
+    },
+    {
+      "id": "c1-058",
+      "subject": "语文",
+      "stem": "“火”字的第一笔是什么？",
+      "options": [
+        "竖",
+        "点",
+        "撇",
+        "捺"
+      ],
+      "answerIndex": 1,
+      "explanation": "“火”的笔顺是点、撇、撇、捺"
+    },
+    {
+      "id": "c1-059",
+      "subject": "语文",
+      "stem": "“江”的偏旁是什么？",
+      "options": [
+        "木",
+        "口",
+        "三点水",
+        "工"
+      ],
+      "answerIndex": 2,
+      "explanation": "“江”左边是三点水"
+    },
+    {
+      "id": "c1-060",
+      "subject": "语文",
+      "stem": "“你”的偏旁是什么？",
+      "options": [
+        "尔",
+        "小",
+        "人",
+        "单人旁"
+      ],
+      "answerIndex": 3,
+      "explanation": "“你”左边是单人旁"
+    },
+    {
+      "id": "c1-061",
+      "subject": "语文",
+      "stem": "“说”的偏旁是什么？",
+      "options": [
+        "言字旁",
+        "三点水",
+        "单人旁",
+        "竖心旁"
+      ],
+      "answerIndex": 0,
+      "explanation": "“说”左边是言字旁"
+    },
+    {
+      "id": "c1-062",
+      "subject": "语文",
+      "stem": "“妈”的偏旁是什么？",
+      "options": [
+        "口",
+        "女字旁",
+        "马",
+        "女"
+      ],
+      "answerIndex": 1,
+      "explanation": "“妈”左边是女字旁"
+    },
+    {
+      "id": "c1-063",
+      "subject": "语文",
+      "stem": "“爸”的偏旁是什么？",
+      "options": [
+        "父",
+        "八",
+        "父字头",
+        "巴"
+      ],
+      "answerIndex": 2,
+      "explanation": "“爸”上面是父字头"
+    },
+    {
+      "id": "c1-064",
+      "subject": "语文",
+      "stem": "“一”字加一笔可以变成哪个字？",
+      "options": [
+        "十",
+        "丁",
+        "七",
+        "二"
+      ],
+      "answerIndex": 3,
+      "explanation": "“一”再加一横就是“二”"
+    },
+    {
+      "id": "c1-065",
+      "subject": "语文",
+      "stem": "“人”字加两笔可以变成哪个字？",
+      "options": [
+        "天",
+        "大",
+        "从",
+        "入"
+      ],
+      "answerIndex": 0,
+      "explanation": "“人”上面加两横就是“天”"
+    },
+    {
+      "id": "c1-066",
+      "subject": "语文",
+      "stem": "下面哪个字是独体字？",
+      "options": [
+        "花",
+        "日",
+        "明",
+        "江"
+      ],
+      "answerIndex": 1,
+      "explanation": "“日”不能再拆成两个字"
+    },
+    {
+      "id": "c1-067",
+      "subject": "语文",
+      "stem": "“江”是什么结构？",
+      "options": [
+        "半包围结构",
+        "独体字",
+        "左右结构",
+        "上下结构"
+      ],
+      "answerIndex": 2,
+      "explanation": "左边三点水，右边工，是左右结构"
+    },
+    {
+      "id": "c1-068",
+      "subject": "语文",
+      "stem": "“花”是什么结构？",
+      "options": [
+        "左右结构",
+        "独体字",
+        "半包围结构",
+        "上下结构"
+      ],
+      "answerIndex": 3,
+      "explanation": "上面草字头，下面化，是上下结构"
+    },
+    {
+      "id": "c1-069",
+      "subject": "语文",
+      "stem": "“星”是什么结构？",
+      "options": [
+        "上下结构",
+        "左右结构",
+        "独体字",
+        "全包围结构"
+      ],
+      "answerIndex": 0,
+      "explanation": "上面日，下面生，是上下结构"
+    },
+    {
+      "id": "c1-070",
+      "subject": "语文",
+      "stem": "“国”是什么结构？",
+      "options": [
+        "半包围结构",
+        "全包围结构",
+        "左右结构",
+        "上下结构"
+      ],
+      "answerIndex": 1,
+      "explanation": "外面是大口框，是全包围结构"
+    },
+    {
+      "id": "c1-071",
+      "subject": "语文",
+      "stem": "“们”可以组成哪个词？",
+      "options": [
+        "你门",
+        "他门",
+        "我们",
+        "我门"
+      ],
+      "answerIndex": 2,
+      "explanation": "“们”常和“我、你、他”组成我们、你们、他们"
+    },
+    {
+      "id": "c1-072",
+      "subject": "语文",
+      "stem": "“跑”可以组成哪个词？",
+      "options": [
+        "跑走",
+        "跑用",
+        "跑吃",
+        "跑步"
+      ],
+      "answerIndex": 3,
+      "explanation": "“跑”和“步”组成跑步"
+    },
+    {
+      "id": "c1-073",
+      "subject": "语文",
+      "stem": "“书”可以组成哪个词？",
+      "options": [
+        "书包",
+        "书走",
+        "书吃",
+        "书跑"
+      ],
+      "answerIndex": 0,
+      "explanation": "“书”和“包”组成书包"
+    },
+    {
+      "id": "c1-074",
+      "subject": "语文",
+      "stem": "一（ ）帽子",
+      "options": [
+        "双",
+        "顶",
+        "条",
+        "只"
+      ],
+      "answerIndex": 1,
+      "explanation": "帽子用“顶”"
+    },
+    {
+      "id": "c1-075",
+      "subject": "语文",
+      "stem": "一（ ）船",
+      "options": [
+        "头",
+        "棵",
+        "艘",
+        "匹"
+      ],
+      "answerIndex": 2,
+      "explanation": "船用“艘”"
+    },
+    {
+      "id": "c1-076",
+      "subject": "语文",
+      "stem": "一（ ）房子",
+      "options": [
+        "条",
+        "张",
+        "片",
+        "座"
+      ],
+      "answerIndex": 3,
+      "explanation": "房子用“座”"
+    },
+    {
+      "id": "c1-077",
+      "subject": "语文",
+      "stem": "一（ ）尺子",
+      "options": [
+        "把",
+        "条",
+        "顶",
+        "匹"
+      ],
+      "answerIndex": 0,
+      "explanation": "尺子用“把”"
+    },
+    {
+      "id": "c1-078",
+      "subject": "语文",
+      "stem": "一（ ）毛巾",
+      "options": [
+        "艘",
+        "条",
+        "顶",
+        "座"
+      ],
+      "answerIndex": 1,
+      "explanation": "毛巾用“条”"
+    },
+    {
+      "id": "c1-079",
+      "subject": "语文",
+      "stem": "“黑”的反义词是什么？",
+      "options": [
+        "蓝",
+        "绿",
+        "白",
         "红"
       ],
       "answerIndex": 2,
-      "explanation": "正确答案是「黑」"
+      "explanation": "黑与白相对"
+    },
+    {
+      "id": "c1-080",
+      "subject": "语文",
+      "stem": "“冷”的反义词是什么？",
+      "options": [
+        "凉",
+        "温",
+        "暖",
+        "热"
+      ],
+      "answerIndex": 3,
+      "explanation": "冷与热相对"
+    },
+    {
+      "id": "c1-081",
+      "subject": "语文",
+      "stem": "“快”的反义词是什么？",
+      "options": [
+        "慢",
+        "急",
+        "忙",
+        "早"
+      ],
+      "answerIndex": 0,
+      "explanation": "快与慢相对"
+    },
+    {
+      "id": "c1-082",
+      "subject": "语文",
+      "stem": "“新”的反义词是什么？",
+      "options": [
+        "多",
+        "旧",
+        "好",
+        "大"
+      ],
+      "answerIndex": 1,
+      "explanation": "新与旧相对"
+    },
+    {
+      "id": "c1-083",
+      "subject": "语文",
+      "stem": "“哭”的反义词是什么？",
+      "options": [
+        "叫",
+        "说",
+        "笑",
+        "喊"
+      ],
+      "answerIndex": 2,
+      "explanation": "哭与笑相对"
+    },
+    {
+      "id": "c1-084",
+      "subject": "语文",
+      "stem": "“开心”的近义词是什么？",
+      "options": [
+        "难过",
+        "生气",
+        "着急",
+        "高兴"
+      ],
+      "answerIndex": 3,
+      "explanation": "开心和高兴意思相近"
+    },
+    {
+      "id": "c1-085",
+      "subject": "语文",
+      "stem": "“着急”的近义词是什么？",
+      "options": [
+        "焦急",
+        "轻松",
+        "安静",
+        "高兴"
+      ],
+      "answerIndex": 0,
+      "explanation": "着急和焦急意思相近"
+    },
+    {
+      "id": "c1-086",
+      "subject": "语文",
+      "stem": "“困难”的反义词是什么？",
+      "options": [
+        "麻烦",
+        "容易",
+        "简单",
+        "复杂"
+      ],
+      "answerIndex": 1,
+      "explanation": "困难与容易相对"
+    },
+    {
+      "id": "c1-087",
+      "subject": "语文",
+      "stem": "逗号表示什么？",
+      "options": [
+        "疑问",
+        "感叹",
+        "句子中间的停顿",
+        "句子结束"
+      ],
+      "answerIndex": 2,
+      "explanation": "逗号表示句子中间的停顿"
+    },
+    {
+      "id": "c1-088",
+      "subject": "语文",
+      "stem": "感叹号表示什么？",
+      "options": [
+        "句子中间的停顿",
+        "疑问",
+        "列举",
+        "强烈的感情"
+      ],
+      "answerIndex": 3,
+      "explanation": "感叹号表示强烈的感情"
+    },
+    {
+      "id": "c1-089",
+      "subject": "语文",
+      "stem": "冒号后面常常用来做什么？",
+      "options": [
+        "引出要说的话",
+        "表示停顿",
+        "表示疑问",
+        "表示列举结束"
+      ],
+      "answerIndex": 0,
+      "explanation": "冒号常用来引出下面的话"
+    },
+    {
+      "id": "c1-090",
+      "subject": "语文",
+      "stem": "“白日依山尽”的下一句是？",
+      "options": [
+        "粒粒皆辛苦",
+        "黄河入海流",
+        "春风吹又生",
+        "低头思故乡"
+      ],
+      "answerIndex": 1,
+      "explanation": "出自《登鹳雀楼》"
+    },
+    {
+      "id": "c1-091",
+      "subject": "语文",
+      "stem": "“举头望明月”的下一句是？",
+      "options": [
+        "春风吹又生",
+        "更上一层楼",
+        "低头思故乡",
+        "黄河入海流"
+      ],
+      "answerIndex": 2,
+      "explanation": "出自《静夜思》"
+    },
+    {
+      "id": "c1-092",
+      "subject": "语文",
+      "stem": "“谁知盘中餐”的下一句是？",
+      "options": [
+        "汗滴禾下土",
+        "锄禾日当午",
+        "春种一粒粟",
+        "粒粒皆辛苦"
+      ],
+      "answerIndex": 3,
+      "explanation": "出自《悯农》"
+    },
+    {
+      "id": "c1-093",
+      "subject": "语文",
+      "stem": "“鹅，鹅，鹅”的下一句是？",
+      "options": [
+        "曲项向天歌",
+        "白毛浮绿水",
+        "红掌拨清波",
+        "春江水暖鸭先知"
+      ],
+      "answerIndex": 0,
+      "explanation": "出自《咏鹅》"
+    },
+    {
+      "id": "c1-094",
+      "subject": "语文",
+      "stem": "字谜：一口咬掉牛尾巴，打一字",
+      "options": [
+        "尾",
+        "告",
+        "牛",
+        "口"
+      ],
+      "answerIndex": 1,
+      "explanation": "“牛”去掉尾巴加上“口”就是“告”"
+    },
+    {
+      "id": "c1-095",
+      "subject": "语文",
+      "stem": "字谜：两个月亮并排站，打一字",
+      "options": [
+        "月",
+        "双",
+        "朋",
+        "明"
+      ],
+      "answerIndex": 2,
+      "explanation": "两个月字并排就是“朋”"
+    },
+    {
+      "id": "c1-096",
+      "subject": "语文",
+      "stem": "下面哪个是 AABB 式词语？",
+      "options": [
+        "高兴高兴",
+        "高兴兴高",
+        "高高高兴",
+        "高高兴兴"
+      ],
+      "answerIndex": 3,
+      "explanation": "AABB 式：高高兴兴、干干净净"
+    },
+    {
+      "id": "c1-097",
+      "subject": "语文",
+      "stem": "“绿油油”是什么式词语？",
+      "options": [
+        "ABB 式",
+        "AABB 式",
+        "ABAB 式",
+        "ABAC 式"
+      ],
+      "answerIndex": 0,
+      "explanation": "绿油油是 ABB 式"
+    },
+    {
+      "id": "c1-098",
+      "subject": "语文",
+      "stem": "“跳高”是什么词？",
+      "options": [
+        "表示心情的词",
+        "表示动作的词",
+        "表示颜色的词",
+        "表示数量的词"
+      ],
+      "answerIndex": 1,
+      "explanation": "跳高表示动作"
+    },
+    {
+      "id": "c1-099",
+      "subject": "语文",
+      "stem": "红彤彤的（ ）",
+      "options": [
+        "书包",
+        "铅笔",
+        "太阳",
+        "桌子"
+      ],
+      "answerIndex": 2,
+      "explanation": "红彤彤常形容太阳、苹果等"
+    },
+    {
+      "id": "c1-100",
+      "subject": "语文",
+      "stem": "“早”字是什么结构？",
+      "options": [
+        "左右结构",
+        "独体字",
+        "半包围结构",
+        "上下结构"
+      ],
+      "answerIndex": 3,
+      "explanation": "上面日，下面十，是上下结构"
     }
   ]
 }

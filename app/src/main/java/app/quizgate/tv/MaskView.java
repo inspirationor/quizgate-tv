@@ -455,6 +455,21 @@ public class MaskView extends FrameLayout {
         select(row * 2 + col);
     }
 
+    /**
+     * 连对称号：连对越多称号越高，比干巴巴的「连对 N 题」更有动力。
+     * 只从 3 连开始显示，避免前两题就刷屏。
+     */
+    private static String comboText(int n) {
+        if (n < 3) return "";
+        String tag;
+        if (n >= 12) tag = "答题王者";
+        else if (n >= 9) tag = "答题超人";
+        else if (n >= 6) tag = "答题小达人";
+        else if (n >= 4) tag = "好厉害";
+        else tag = "稳住";
+        return "　连对 " + n + " 题，" + tag + "！";
+    }
+
     private void answer(int i) {
         if (answering || pinVisible || q == null) return;
         answering = true;
@@ -483,7 +498,7 @@ public class MaskView extends FrameLayout {
                     postDelayed(host::onSolved, 2000);
                 }
             } else {
-                String combo = streak >= 3 ? "　连对 " + streak + " 题！" : "";
+                String combo = comboText(streak);
                 showFeedback(praise + " 再答 " + (required - solvedCount) + " 题续时" + combo, Ui.OK);
                 // 原来 850ms 一眨眼就换题，孩子根本读不完；拉到 2.2s 能读完再进下一题
                 postDelayed(this::nextQuestion, 2200);
